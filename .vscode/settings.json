@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\doudou\\.conda\\envs\\transh_sns\\python.exe",
+    "python.analysis.extraPaths": [],
+    "files.associations": {
+        "*.py": "python"
+    },
+    "editor.formatOnSave": true,
+    "jupyter.alwaysTrustNotebooks": true
+}
